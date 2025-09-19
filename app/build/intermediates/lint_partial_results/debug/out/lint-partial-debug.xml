@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.1.0" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.kotlinapp.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.color.black"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="8"
+            column="12"
+            startOffset="293"
+            endLine="8"
+            endColumn="24"
+            endOffset="305"/>
+        <location id="R.color.teal_700"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="7"
+            column="12"
+            startOffset="248"
+            endLine="7"
+            endColumn="27"
+            endOffset="263"/>
+        <location id="R.color.white"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="9"
+            column="12"
+            startOffset="335"
+            endLine="9"
+            endColumn="24"
+            endOffset="347"/>
+        <location id="R.color.purple_700"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="5"
+            column="12"
+            startOffset="156"
+            endLine="5"
+            endColumn="29"
+            endOffset="173"/>
+        <location id="R.color.purple_500"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="4"
+            column="12"
+            startOffset="109"
+            endLine="4"
+            endColumn="29"
+            endOffset="126"/>
+        <location id="R.string.instruction_text"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="4"
+            column="13"
+            startOffset="171"
+            endLine="4"
+            endColumn="36"
+            endOffset="194"/>
+        <location id="R.color.purple_200"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="3"
+            column="12"
+            startOffset="62"
+            endLine="3"
+            endColumn="29"
+            endOffset="79"/>
+        <entry
+            name="model"
+            string="color[purple_200(D),instruction_color(D),black(D),teal_200(D),background_color(U),white(D),teal_700(D),purple_700(D),text_color(U),success_color(U),purple_500(D),status_background_color(U)],drawable[button_background(U),status_background(U),input_background(U)],id[greetingResult(U),greetingButton(U),calculationResult(U),welcomeText(U),calculateButton(U),number1(U),number2(U),nameInput(U),operatorSpinner(U),statusText(D),nameLabel(U),calculatorLabel(U),calculatorLayout(U)],layout[activity_main(U)],string[status_message(U),instruction_text(D),welcome_message(U),app_name(U)],style[Theme_Material3_DayNight_NoActionBar(R)];c^8^9,d^b^9,e^8,1c^4^1f^8^12^e^19^c^16^d^9^10^f^1a^1b^13^1d^11;;;"/>
+        <location id="R.color.teal_200"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="6"
+            column="12"
+            startOffset="203"
+            endLine="6"
+            endColumn="27"
+            endOffset="218"/>
+        <location id="R.color.instruction_color"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="14"
+            column="12"
+            startOffset="517"
+            endLine="14"
+            endColumn="36"
+            endOffset="541"/>
+    </map>
+
+</incidents>
