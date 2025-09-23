@@ -1,50 +1,6 @@
 [
     {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/drawable_input_background.xml.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/drawable/input_background.xml"
-    },
-    {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/drawable_profile_picture_background.xml.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/drawable/profile_picture_background.xml"
-    },
-    {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/drawable_status_background.xml.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/drawable/status_background.xml"
-    },
-    {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/drawable_circular_profile_image.xml.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/drawable/circular_profile_image.xml"
-    },
-    {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/drawable_photo_profile.jpeg.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/drawable/photo_profile.jpeg"
-    },
-    {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/layout_activity_main.xml.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/layout/activity_main.xml"
-    },
-    {
-        "merged": "com.example.kotlinapp-merged_res-31:/drawable_circular_photo.xml.flat",
-        "source": "com.example.kotlinapp-main-33:/drawable/circular_photo.xml"
-    },
-    {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/drawable_circular_image.xml.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/drawable/circular_image.xml"
-    },
-    {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/drawable_gradient_background.xml.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/drawable/gradient_background.xml"
-    },
-    {
-        "merged": "com.example.kotlinapp-merged_res-31:/layout_activity_main.xml.flat",
-        "source": "com.example.kotlinapp-main-33:/layout/activity_main.xml"
-    },
-    {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/drawable_blue_button_background.xml.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/drawable/blue_button_background.xml"
-    },
-    {
-        "merged": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-merged_res-31:/drawable_button_background.xml.flat",
-        "source": "/Users/macbook/.gradle/daemon/8.5/com.example.kotlinapp-main-33:/drawable/button_background.xml"
+        "merged": "com.example.kotlinapp-merged_res-59:/layout_activity_main.xml.flat",
+        "source": "com.example.kotlinapp-main-61:/layout/activity_main.xml"
     }
 ]

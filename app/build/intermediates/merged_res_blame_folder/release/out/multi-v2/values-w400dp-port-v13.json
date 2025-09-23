@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.kotlinapp-mergeReleaseResources-29:/values-w400dp-port-v13/values-w400dp-port-v13.xml",
+            "outputFile": "com.example.kotlinapp-mergeReleaseResources-57:/values-w400dp-port-v13/values-w400dp-port-v13.xml",
             "map": [
                 {
-                    "source": "/Users/macbook/.gradle/caches/transforms-3/5770026167c130682055c6e792ddcbfd/transformed/material-1.11.0/res/values-w400dp-port-v13/values-w400dp-port-v13.xml",
+                    "source": "/Users/macbook/.gradle/caches/transforms-3/b865517b0c45b483fd8712b2e037a215/transformed/material-1.11.0/res/values-w400dp-port-v13/values-w400dp-port-v13.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",

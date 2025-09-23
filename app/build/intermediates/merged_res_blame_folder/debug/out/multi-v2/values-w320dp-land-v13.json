@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.kotlinapp-mergeDebugResources-29:/values-w320dp-land-v13/values-w320dp-land-v13.xml",
+            "outputFile": "com.example.kotlinapp-mergeDebugResources-57:/values-w320dp-land-v13/values-w320dp-land-v13.xml",
             "map": [
                 {
-                    "source": "/Users/macbook/.gradle/caches/transforms-3/5770026167c130682055c6e792ddcbfd/transformed/material-1.11.0/res/values-w320dp-land-v13/values-w320dp-land-v13.xml",
+                    "source": "/Users/macbook/.gradle/caches/transforms-3/f97ccbf594641b4ffc8eb2e8ee07b55e/transformed/material-1.11.0/res/values-w320dp-land-v13/values-w320dp-land-v13.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",

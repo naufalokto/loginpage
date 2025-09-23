@@ -1,18 +1,6 @@
 [
     {
-        "merged": "com.example.kotlinapp-merged_res-31:/drawable_input_background.xml.flat",
-        "source": "com.example.kotlinapp-main-32:/drawable/input_background.xml"
-    },
-    {
-        "merged": "com.example.kotlinapp-merged_res-31:/drawable_button_background.xml.flat",
-        "source": "com.example.kotlinapp-main-32:/drawable/button_background.xml"
-    },
-    {
-        "merged": "com.example.kotlinapp-merged_res-31:/layout_activity_main.xml.flat",
-        "source": "com.example.kotlinapp-main-32:/layout/activity_main.xml"
-    },
-    {
-        "merged": "com.example.kotlinapp-merged_res-31:/drawable_status_background.xml.flat",
-        "source": "com.example.kotlinapp-main-32:/drawable/status_background.xml"
+        "merged": "com.example.kotlinapp-merged_res-59:/layout_activity_main.xml.flat",
+        "source": "com.example.kotlinapp-main-60:/layout/activity_main.xml"
     }
 ]

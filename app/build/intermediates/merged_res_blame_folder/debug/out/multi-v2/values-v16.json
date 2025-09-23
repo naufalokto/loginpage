@@ -1,10 +1,20 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.kotlinapp-mergeDebugResources-29:/values-v16/values-v16.xml",
+            "outputFile": "com.example.kotlinapp-mergeDebugResources-57:/values-v16/values-v16.xml",
             "map": [
                 {
-                    "source": "/Users/macbook/.gradle/caches/transforms-3/df0cd03a14f2fe9204e11ea3400d1502/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
+                    "source": "/Users/macbook/.gradle/caches/transforms-3/583fb8db7ec38bc43e3f1b2ae8ac461c/transformed/core-1.12.0/res/values-v16/values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                },
+                {
+                    "source": "/Users/macbook/.gradle/caches/transforms-3/63e0d14e946c4c93a766acfe50acebb5/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -20,16 +30,6 @@
                         "endLines": "6",
                         "endColumns": "12",
                         "endOffsets": "289"
-                    }
-                },
-                {
-                    "source": "/Users/macbook/.gradle/caches/transforms-3/31d979b205dee59d21a56dcfb14c6291/transformed/core-1.12.0/res/values-v16/values-v16.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endColumns": "65",
-                        "endOffsets": "116"
                     }
                 }
             ]
