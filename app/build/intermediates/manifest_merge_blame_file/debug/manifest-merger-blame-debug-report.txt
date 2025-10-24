@@ -8,118 +8,352 @@
 8        android:minSdkVersion="24"
 9        android:targetSdkVersion="34" />
 10
-11    <permission
-11-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/583fb8db7ec38bc43e3f1b2ae8ac461c/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
-12        android:name="com.example.kotlinapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-12-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/583fb8db7ec38bc43e3f1b2ae8ac461c/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
-13        android:protectionLevel="signature" />
-13-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/583fb8db7ec38bc43e3f1b2ae8ac461c/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
-14
-15    <uses-permission android:name="com.example.kotlinapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-15-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/583fb8db7ec38bc43e3f1b2ae8ac461c/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
-15-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/583fb8db7ec38bc43e3f1b2ae8ac461c/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
-16
-17    <application
-17-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:5:5-21:19
-18        android:allowBackup="true"
-18-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:6:9-35
-19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-19-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/583fb8db7ec38bc43e3f1b2ae8ac461c/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
-20        android:debuggable="true"
-21        android:extractNativeLibs="false"
-22        android:icon="@android:mipmap/sym_def_app_icon"
-22-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:7:9-56
-23        android:label="@string/app_name"
-23-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:8:9-41
-24        android:supportsRtl="true"
-24-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:9:9-35
-25        android:theme="@style/Theme.Material3.DayNight.NoActionBar" >
-25-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:10:9-68
-26        <activity
-26-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:12:9-20:20
-27            android:name="com.example.kotlinapp.MainActivity"
-27-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:13:13-41
-28            android:exported="true"
-28-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:14:13-36
-29            android:theme="@style/Theme.Material3.DayNight.NoActionBar" >
-29-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:15:13-72
-30            <intent-filter>
-30-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:16:13-19:29
-31                <action android:name="android.intent.action.MAIN" />
-31-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:17:17-69
-31-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:17:25-66
-32
-33                <category android:name="android.intent.category.LAUNCHER" />
-33-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:18:17-77
-33-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:18:27-74
-34            </intent-filter>
-35        </activity>
-36
-37        <provider
-37-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/27717245c0b1d5710b7f0676889b949f/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
-38            android:name="androidx.startup.InitializationProvider"
-38-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/27717245c0b1d5710b7f0676889b949f/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:25:13-67
-39            android:authorities="com.example.kotlinapp.androidx-startup"
-39-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/27717245c0b1d5710b7f0676889b949f/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:26:13-68
-40            android:exported="false" >
-40-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/27717245c0b1d5710b7f0676889b949f/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:27:13-37
-41            <meta-data
-41-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/27717245c0b1d5710b7f0676889b949f/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
-42                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-42-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/27717245c0b1d5710b7f0676889b949f/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
-43                android:value="androidx.startup" />
-43-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/27717245c0b1d5710b7f0676889b949f/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
-44            <meta-data
-44-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbook/.gradle/caches/transforms-3/7e98dea6a2cc49121615c1d35f7efe29/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
-45                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-45-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbook/.gradle/caches/transforms-3/7e98dea6a2cc49121615c1d35f7efe29/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
-46                android:value="androidx.startup" />
-46-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbook/.gradle/caches/transforms-3/7e98dea6a2cc49121615c1d35f7efe29/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
-47            <meta-data
-47-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
-48                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-48-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
-49                android:value="androidx.startup" />
-49-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
-50        </provider>
-51
-52        <receiver
-52-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
-53            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-53-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
-54            android:directBootAware="false"
-54-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
-55            android:enabled="true"
-55-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
-56            android:exported="true"
-56-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
-57            android:permission="android.permission.DUMP" >
-57-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
-58            <intent-filter>
-58-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
-59                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-59-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
-59-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+11    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+11-->[androidx.media3:media3-common:1.2.0] /Users/macbook/.gradle/caches/transforms-3/2587ad91e56e884af3f9fcc01e0a63e6/transformed/jetified-media3-common-1.2.0/AndroidManifest.xml:22:5-79
+11-->[androidx.media3:media3-common:1.2.0] /Users/macbook/.gradle/caches/transforms-3/2587ad91e56e884af3f9fcc01e0a63e6/transformed/jetified-media3-common-1.2.0/AndroidManifest.xml:22:22-76
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:25:5-67
+12-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:25:22-64
+13    <uses-permission android:name="android.permission.WAKE_LOCK" />
+13-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:25:5-68
+13-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:25:22-65
+14    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+14-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:26:5-110
+14-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:26:22-107
+15    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+15-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:25:5-79
+15-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:25:22-76
+16    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+16-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:26:5-88
+16-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:26:22-85
+17    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+17-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:27:5-82
+17-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:27:22-79
+18
+19    <permission
+19-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/51ade4aa973ef8ea26a0a79c99519cf4/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+20        android:name="com.example.kotlinapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/51ade4aa973ef8ea26a0a79c99519cf4/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/51ade4aa973ef8ea26a0a79c99519cf4/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.example.kotlinapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+23-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/51ade4aa973ef8ea26a0a79c99519cf4/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/51ade4aa973ef8ea26a0a79c99519cf4/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+24
+25    <application
+25-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:5:5-21:19
+26        android:allowBackup="true"
+26-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:6:9-35
+27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+27-->[androidx.core:core:1.12.0] /Users/macbook/.gradle/caches/transforms-3/51ade4aa973ef8ea26a0a79c99519cf4/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+28        android:debuggable="true"
+29        android:extractNativeLibs="false"
+30        android:icon="@android:mipmap/sym_def_app_icon"
+30-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:7:9-56
+31        android:label="@string/app_name"
+31-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:8:9-41
+32        android:supportsRtl="true"
+32-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:9:9-35
+33        android:theme="@style/Theme.Material3.DayNight.NoActionBar" >
+33-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:10:9-68
+34        <activity
+34-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:12:9-20:20
+35            android:name="com.example.kotlinapp.MainActivity"
+35-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:13:13-41
+36            android:exported="true"
+36-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:14:13-36
+37            android:theme="@style/Theme.Material3.DayNight.NoActionBar" >
+37-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:15:13-72
+38            <intent-filter>
+38-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:16:13-19:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:17:17-69
+39-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:17:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:18:17-77
+41-->/Users/macbook/Documents/appsdev/app/src/main/AndroidManifest.xml:18:27-74
+42            </intent-filter>
+43        </activity>
+44        <activity
+44-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:29:9-46:20
+45            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+45-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:30:13-80
+46            android:excludeFromRecents="true"
+46-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:31:13-46
+47            android:exported="true"
+47-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:32:13-36
+48            android:launchMode="singleTask"
+48-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:33:13-44
+49            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+49-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:34:13-72
+50            <intent-filter>
+50-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:35:13-45:29
+51                <action android:name="android.intent.action.VIEW" />
+51-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:17-69
+51-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:25-66
+52
+53                <category android:name="android.intent.category.DEFAULT" />
+53-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:17-76
+53-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:27-73
+54                <category android:name="android.intent.category.BROWSABLE" />
+54-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:17-78
+54-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:27-75
+55
+56                <data
+56-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:41:17-44:51
+57                    android:host="firebase.auth"
+57-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:42:21-49
+58                    android:path="/"
+58-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:43:21-37
+59                    android:scheme="genericidp" />
+59-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:44:21-48
 60            </intent-filter>
-61            <intent-filter>
-61-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
-62                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-62-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
-62-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
-63            </intent-filter>
-64            <intent-filter>
-64-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
-65                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-65-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
-65-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
-66            </intent-filter>
-67            <intent-filter>
-67-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
-68                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-68-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
-68-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbook/.gradle/caches/transforms-3/38327360da068c4dabf9664a8ee1a382/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
-69            </intent-filter>
-70        </receiver>
-71    </application>
-72
-73</manifest>
+61        </activity>
+62        <activity
+62-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:47:9-64:20
+63            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+63-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:48:13-79
+64            android:excludeFromRecents="true"
+64-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:49:13-46
+65            android:exported="true"
+65-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:50:13-36
+66            android:launchMode="singleTask"
+66-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:51:13-44
+67            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+67-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:52:13-72
+68            <intent-filter>
+68-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:53:13-63:29
+69                <action android:name="android.intent.action.VIEW" />
+69-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:17-69
+69-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:25-66
+70
+71                <category android:name="android.intent.category.DEFAULT" />
+71-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:17-76
+71-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:27-73
+72                <category android:name="android.intent.category.BROWSABLE" />
+72-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:17-78
+72-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:27-75
+73
+74                <data
+74-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:41:17-44:51
+75                    android:host="firebase.auth"
+75-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:42:21-49
+76                    android:path="/"
+76-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:43:21-37
+77                    android:scheme="recaptcha" />
+77-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:44:21-48
+78            </intent-filter>
+79        </activity>
+80
+81        <service
+81-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:66:9-72:19
+82            android:name="com.google.firebase.components.ComponentDiscoveryService"
+82-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:67:13-84
+83            android:directBootAware="true"
+83-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:32:13-43
+84            android:exported="false" >
+84-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:68:13-37
+85            <meta-data
+85-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:69:13-71:85
+86                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+86-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:70:17-109
+87                android:value="com.google.firebase.components.ComponentRegistrar" />
+87-->[com.google.firebase:firebase-auth:22.3.0] /Users/macbook/.gradle/caches/transforms-3/2568cce228b815ab82fc39d573d0a1b7/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:71:17-82
+88            <meta-data
+88-->[com.google.firebase:firebase-firestore:24.10.0] /Users/macbook/.gradle/caches/transforms-3/0ae718fc5c4948c3b21a21511c1fccaf/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:17:13-19:85
+89                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+89-->[com.google.firebase:firebase-firestore:24.10.0] /Users/macbook/.gradle/caches/transforms-3/0ae718fc5c4948c3b21a21511c1fccaf/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:18:17-122
+90                android:value="com.google.firebase.components.ComponentRegistrar" />
+90-->[com.google.firebase:firebase-firestore:24.10.0] /Users/macbook/.gradle/caches/transforms-3/0ae718fc5c4948c3b21a21511c1fccaf/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:19:17-82
+91            <meta-data
+91-->[com.google.firebase:firebase-firestore:24.10.0] /Users/macbook/.gradle/caches/transforms-3/0ae718fc5c4948c3b21a21511c1fccaf/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:20:13-22:85
+92                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+92-->[com.google.firebase:firebase-firestore:24.10.0] /Users/macbook/.gradle/caches/transforms-3/0ae718fc5c4948c3b21a21511c1fccaf/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:21:17-111
+93                android:value="com.google.firebase.components.ComponentRegistrar" />
+93-->[com.google.firebase:firebase-firestore:24.10.0] /Users/macbook/.gradle/caches/transforms-3/0ae718fc5c4948c3b21a21511c1fccaf/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:22:17-82
+94            <meta-data
+94-->[com.google.firebase:firebase-database:20.3.0] /Users/macbook/.gradle/caches/transforms-3/d469c3ec1eb4ad2cc2aaa8b7fe184f24/transformed/jetified-firebase-database-20.3.0/AndroidManifest.xml:29:13-31:85
+95                android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar"
+95-->[com.google.firebase:firebase-database:20.3.0] /Users/macbook/.gradle/caches/transforms-3/d469c3ec1eb4ad2cc2aaa8b7fe184f24/transformed/jetified-firebase-database-20.3.0/AndroidManifest.xml:30:17-120
+96                android:value="com.google.firebase.components.ComponentRegistrar" />
+96-->[com.google.firebase:firebase-database:20.3.0] /Users/macbook/.gradle/caches/transforms-3/d469c3ec1eb4ad2cc2aaa8b7fe184f24/transformed/jetified-firebase-database-20.3.0/AndroidManifest.xml:31:17-82
+97            <meta-data
+97-->[com.google.firebase:firebase-database:20.3.0] /Users/macbook/.gradle/caches/transforms-3/d469c3ec1eb4ad2cc2aaa8b7fe184f24/transformed/jetified-firebase-database-20.3.0/AndroidManifest.xml:32:13-34:85
+98                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+98-->[com.google.firebase:firebase-database:20.3.0] /Users/macbook/.gradle/caches/transforms-3/d469c3ec1eb4ad2cc2aaa8b7fe184f24/transformed/jetified-firebase-database-20.3.0/AndroidManifest.xml:33:17-109
+99                android:value="com.google.firebase.components.ComponentRegistrar" />
+99-->[com.google.firebase:firebase-database:20.3.0] /Users/macbook/.gradle/caches/transforms-3/d469c3ec1eb4ad2cc2aaa8b7fe184f24/transformed/jetified-firebase-database-20.3.0/AndroidManifest.xml:34:17-82
+100            <meta-data
+100-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:37:13-39:85
+101                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+101-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:38:17-139
+102                android:value="com.google.firebase.components.ComponentRegistrar" />
+102-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:39:17-82
+103            <meta-data
+103-->[com.google.firebase:firebase-installations:17.2.0] /Users/macbook/.gradle/caches/transforms-3/daf44acc6ef7f5a75f8ed6835ba23446/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:15:13-17:85
+104                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+104-->[com.google.firebase:firebase-installations:17.2.0] /Users/macbook/.gradle/caches/transforms-3/daf44acc6ef7f5a75f8ed6835ba23446/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:16:17-130
+105                android:value="com.google.firebase.components.ComponentRegistrar" />
+105-->[com.google.firebase:firebase-installations:17.2.0] /Users/macbook/.gradle/caches/transforms-3/daf44acc6ef7f5a75f8ed6835ba23446/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:17:17-82
+106            <meta-data
+106-->[com.google.firebase:firebase-installations:17.2.0] /Users/macbook/.gradle/caches/transforms-3/daf44acc6ef7f5a75f8ed6835ba23446/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:18:13-20:85
+107                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+107-->[com.google.firebase:firebase-installations:17.2.0] /Users/macbook/.gradle/caches/transforms-3/daf44acc6ef7f5a75f8ed6835ba23446/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:19:17-127
+108                android:value="com.google.firebase.components.ComponentRegistrar" />
+108-->[com.google.firebase:firebase-installations:17.2.0] /Users/macbook/.gradle/caches/transforms-3/daf44acc6ef7f5a75f8ed6835ba23446/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:20:17-82
+109            <meta-data
+109-->[com.google.firebase:firebase-common-ktx:20.4.2] /Users/macbook/.gradle/caches/transforms-3/90bcbcf99e41e34ccf83b0a9b94c9399/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:12:13-14:85
+110                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+110-->[com.google.firebase:firebase-common-ktx:20.4.2] /Users/macbook/.gradle/caches/transforms-3/90bcbcf99e41e34ccf83b0a9b94c9399/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:13:17-116
+111                android:value="com.google.firebase.components.ComponentRegistrar" />
+111-->[com.google.firebase:firebase-common-ktx:20.4.2] /Users/macbook/.gradle/caches/transforms-3/90bcbcf99e41e34ccf83b0a9b94c9399/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:14:17-82
+112            <meta-data
+112-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:35:13-37:85
+113                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+113-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:36:17-109
+114                android:value="com.google.firebase.components.ComponentRegistrar" />
+114-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:37:17-82
+115        </service>
+116
+117        <receiver
+117-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:29:9-33:20
+118            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+118-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:30:13-85
+119            android:enabled="true"
+119-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:31:13-35
+120            android:exported="false" >
+120-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:32:13-37
+121        </receiver>
+122
+123        <service
+123-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:35:9-38:40
+124            android:name="com.google.android.gms.measurement.AppMeasurementService"
+124-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:36:13-84
+125            android:enabled="true"
+125-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:37:13-35
+126            android:exported="false" />
+126-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:38:13-37
+127        <service
+127-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:39:9-43:72
+128            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+128-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:40:13-87
+129            android:enabled="true"
+129-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:41:13-35
+130            android:exported="false"
+130-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:42:13-37
+131            android:permission="android.permission.BIND_JOB_SERVICE" />
+131-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/macbook/.gradle/caches/transforms-3/30d76b864ea9eb7c5456eb8d2245a6a8/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:43:13-69
+132
+133        <property
+133-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:30:9-32:61
+134            android:name="android.adservices.AD_SERVICES_CONFIG"
+134-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:31:13-65
+135            android:resource="@xml/ga_ad_services_config" />
+135-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/macbook/.gradle/caches/transforms-3/eacef9b6e6ef29d943b9798b6c5a007f/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:32:13-58
+136
+137        <provider
+137-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:23:9-28:39
+138            android:name="com.google.firebase.provider.FirebaseInitProvider"
+138-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:24:13-77
+139            android:authorities="com.example.kotlinapp.firebaseinitprovider"
+139-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:25:13-72
+140            android:directBootAware="true"
+140-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:26:13-43
+141            android:exported="false"
+141-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:27:13-37
+142            android:initOrder="100" />
+142-->[com.google.firebase:firebase-common:20.4.2] /Users/macbook/.gradle/caches/transforms-3/c4a17aece6de2b5dfef4709146387442/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:28:13-36
+143
+144        <activity
+144-->[com.google.android.gms:play-services-base:18.1.0] /Users/macbook/.gradle/caches/transforms-3/28737f603733aa30cbb0d623224924c6/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+145            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+145-->[com.google.android.gms:play-services-base:18.1.0] /Users/macbook/.gradle/caches/transforms-3/28737f603733aa30cbb0d623224924c6/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+146            android:exported="false"
+146-->[com.google.android.gms:play-services-base:18.1.0] /Users/macbook/.gradle/caches/transforms-3/28737f603733aa30cbb0d623224924c6/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+147            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+147-->[com.google.android.gms:play-services-base:18.1.0] /Users/macbook/.gradle/caches/transforms-3/28737f603733aa30cbb0d623224924c6/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+148
+149        <provider
+149-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/b8fa925afade2b7c1ad579b20bf5994d/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+150            android:name="androidx.startup.InitializationProvider"
+150-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/b8fa925afade2b7c1ad579b20bf5994d/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:25:13-67
+151            android:authorities="com.example.kotlinapp.androidx-startup"
+151-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/b8fa925afade2b7c1ad579b20bf5994d/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:26:13-68
+152            android:exported="false" >
+152-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/b8fa925afade2b7c1ad579b20bf5994d/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:27:13-37
+153            <meta-data
+153-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/b8fa925afade2b7c1ad579b20bf5994d/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+154                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+154-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/b8fa925afade2b7c1ad579b20bf5994d/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
+155                android:value="androidx.startup" />
+155-->[androidx.emoji2:emoji2:1.4.0] /Users/macbook/.gradle/caches/transforms-3/b8fa925afade2b7c1ad579b20bf5994d/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
+156            <meta-data
+156-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/macbook/.gradle/caches/transforms-3/df233e47a17639436d266d6309727e39/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+157                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+157-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/macbook/.gradle/caches/transforms-3/df233e47a17639436d266d6309727e39/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+158                android:value="androidx.startup" />
+158-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/macbook/.gradle/caches/transforms-3/df233e47a17639436d266d6309727e39/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+159            <meta-data
+159-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+160                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+160-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+161                android:value="androidx.startup" />
+161-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+162        </provider>
+163
+164        <uses-library
+164-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/macbook/.gradle/caches/transforms-3/7934b0c09865d25959d083234d94b953/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:23:9-25:40
+165            android:name="android.ext.adservices"
+165-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/macbook/.gradle/caches/transforms-3/7934b0c09865d25959d083234d94b953/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:24:13-50
+166            android:required="false" />
+166-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/macbook/.gradle/caches/transforms-3/7934b0c09865d25959d083234d94b953/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:25:13-37
+167
+168        <meta-data
+168-->[com.google.android.gms:play-services-basement:18.1.0] /Users/macbook/.gradle/caches/transforms-3/991fcbfb1b42ae6eea7a117cb8242372/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+169            android:name="com.google.android.gms.version"
+169-->[com.google.android.gms:play-services-basement:18.1.0] /Users/macbook/.gradle/caches/transforms-3/991fcbfb1b42ae6eea7a117cb8242372/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+170            android:value="@integer/google_play_services_version" />
+170-->[com.google.android.gms:play-services-basement:18.1.0] /Users/macbook/.gradle/caches/transforms-3/991fcbfb1b42ae6eea7a117cb8242372/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+171
+172        <receiver
+172-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+173            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+173-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+174            android:directBootAware="false"
+174-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+175            android:enabled="true"
+175-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+176            android:exported="true"
+176-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+177            android:permission="android.permission.DUMP" >
+177-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+178            <intent-filter>
+178-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+179                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+180            </intent-filter>
+181            <intent-filter>
+181-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+182                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+182-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+182-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+183            </intent-filter>
+184            <intent-filter>
+184-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+185                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+185-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+185-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+186            </intent-filter>
+187            <intent-filter>
+187-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+188                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+188-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+188-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/macbook/.gradle/caches/transforms-3/dce11d6947912591de09aed74491272f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+189            </intent-filter>
+190        </receiver>
+191    </application>
+192
+193</manifest>

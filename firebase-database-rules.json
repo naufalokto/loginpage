@@ -1,0 +1,108 @@
+{
+  "rules": {
+    // INI ADALAH PENGGANTI DDL SECURITY - aturan keamanan Firebase
+    "videos": {
+      // READ: Semua user bisa baca video public
+      ".read": "auth != null || data.child('isPublic').val() == true",
+      
+      // WRITE: Hanya user yang login bisa tulis
+      ".write": "auth != null",
+      
+      // VALIDATION: Validasi struktur data
+      "$videoId": {
+        ".validate": "newData.hasChildren(['id', 'title', 'filename', 'mimeType', 'uploadDate'])",
+        
+        "id": {
+          ".validate": "newData.isNumber() && newData.val() > 0"
+        },
+        "title": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 200"
+        },
+        "filename": {
+          ".validate": "newData.isString() && newData.val().length > 0"
+        },
+        "fileSize": {
+          ".validate": "newData.isNumber() && newData.val() > 0"
+        },
+        "duration": {
+          ".validate": "newData.isNumber() && newData.val() > 0"
+        },
+        "isPublic": {
+          ".validate": "newData.isBoolean()"
+        },
+        "uploadDate": {
+          ".validate": "newData.isString()"
+        }
+      }
+    },
+    
+    "users": {
+      // READ: User hanya bisa baca data sendiri
+      ".read": "auth != null && $uid == auth.uid",
+      
+      // WRITE: User hanya bisa tulis data sendiri
+      ".write": "auth != null && $uid == auth.uid",
+      
+      "$uid": {
+        ".validate": "newData.hasChildren(['id', 'name', 'email', 'createdAt'])",
+        
+        "id": {
+          ".validate": "newData.isString() && newData.val() == auth.uid"
+        },
+        "name": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 100"
+        },
+        "email": {
+          ".validate": "newData.isString() && newData.val().matches(/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$/)"
+        }
+      }
+    },
+    
+    "comments": {
+      // READ: Semua user bisa baca comment yang approved
+      ".read": "auth != null",
+      
+      // WRITE: Hanya user yang login bisa tulis
+      ".write": "auth != null",
+      
+      "$commentId": {
+        ".validate": "newData.hasChildren(['id', 'videoId', 'userId', 'text', 'createdAt'])",
+        
+        "userId": {
+          ".validate": "newData.isString() && newData.val() == auth.uid"
+        },
+        "text": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 500"
+        },
+        "isApproved": {
+          ".validate": "newData.isBoolean()"
+        }
+      }
+    },
+    
+    // INDEXES (menggantikan DDL INDEX)
+    "video_indexes": {
+      "by_public": {
+        ".indexOn": ["isPublic"]
+      },
+      "by_upload_date": {
+        ".indexOn": ["uploadDate"]
+      },
+      "by_file_size": {
+        ".indexOn": ["fileSize"]
+      }
+    },
+    
+    "comment_indexes": {
+      "by_video": {
+        ".indexOn": ["videoId"]
+      },
+      "by_user": {
+        ".indexOn": ["userId"]
+      },
+      "by_approved": {
+        ".indexOn": ["isApproved"]
+      }
+    }
+  }
+}

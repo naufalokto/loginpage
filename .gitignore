@@ -30,3 +30,4 @@ generated/
 
 # Logs
 *.log
+venv/

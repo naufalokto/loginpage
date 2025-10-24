@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.kotlinapp-mergeDebugResources-57:/values-v26/values-v26.xml",
+            "outputFile": "com.example.kotlinapp-mergeDebugResources-71:/values-v26/values-v26.xml",
             "map": [
                 {
-                    "source": "/Users/macbook/.gradle/caches/transforms-3/63e0d14e946c4c93a766acfe50acebb5/transformed/appcompat-1.6.1/res/values-v26/values-v26.xml",
+                    "source": "/Users/macbook/.gradle/caches/transforms-3/13744410178e32751e2bb8a3da5a4822/transformed/appcompat-1.6.1/res/values-v26/values-v26.xml",
                     "from": {
                         "startLines": "2,3,4,8,12,16",
                         "startColumns": "4,4,4,4,4,4",
